@@ -237,7 +237,15 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
     h1.text-theme[style*="2.5rem"] { font-size: 1.9rem !important; }
     h2[style*="font-size: 2rem"] { font-size: 1.6rem !important; }
     .space-top[style*="padding: 80px 0"] { padding: 40px 0 !important; }
-    .footer-area .col-lg-3 { text-align: left; }
+    /* Pied de page mobile : tout centré, colonnes séparées */
+    .footer-area .col-lg-3 { text-align: center; }
+    .footer-area .col-lg-3 + .col-lg-3 { padding-top: 26px; border-top: 1px solid rgba(212, 175, 85, .18); }
+    .footer-area .footer-title { margin-bottom: 18px !important; }
+    .footer-area .social-links { justify-content: center; }
+    .footer-area .footer-links li > a,
+    .footer-area .footer-contact li { justify-content: center; }
+    .footer-area .footer-links li > a i { display: none; }
+    .footer-area .footer-contact li span { text-align: left; }
 }
 
 @media (max-width: 479px) {
