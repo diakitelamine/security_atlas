@@ -531,3 +531,26 @@ i.fas[style*="font-size: 2rem"]::before,
     transition: background .3s ease, color .3s ease;
 }
 .arx-card:has(> .arx-round):hover .arx-card__more { background: var(--arx-gold); color: #000; }
+
+/* Cartes des pages de détail (photo ronde) : même présentation que l'accueil */
+.service-card:has(> .arx-round) {
+    display: flex; flex-direction: column; align-items: center; text-align: center;
+    padding: 34px 26px 26px !important;
+}
+.service-card:has(> .arx-round) .arx-round { --arx-round: 130px; }
+.service-card:has(> .arx-round) > h3 {
+    position: relative; font-size: 1.25rem !important; color: #fff !important;
+    padding-bottom: 14px; margin-bottom: 18px !important;
+}
+.service-card:has(> .arx-round) > h3::after {
+    content: ""; position: absolute; left: 50%; bottom: 0; transform: translateX(-50%);
+    width: 42px; height: 2px; border-radius: 2px; background: var(--arx-gold);
+}
+.service-card:has(> .arx-round) > p { margin-bottom: 0; }
+.service-card:has(> .arx-round) > ul { width: 100%; margin: 0 !important; }
+.service-card:has(> .arx-round) > ul li {
+    padding: 8px 0; margin: 0 !important; font-size: .95rem;
+    border-bottom: 1px solid rgba(255, 255, 255, .06);
+}
+.service-card:has(> .arx-round) > ul li:last-child { border-bottom: 0; }
+.service-card:has(> .arx-round) > ul li i { font-size: .8rem; margin-right: 8px !important; }
