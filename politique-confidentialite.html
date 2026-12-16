@@ -5,15 +5,38 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Politique de Confidentialité - 1150 ARXION</title>
     <!-- Favicon -->
-    <link rel="shortcut icon" href="assets/img/logos/Logo1150.png" type="image/x-icon">
+    <link rel="shortcut icon" href="assets/img/logos/Logo1150-transparent.png" type="image/x-icon">
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="assets/css/bootstrap.min.css">
     <!-- Font Awesome -->
     <link rel="stylesheet" href="assets/css/fontawesome.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { background: #0b0b0b; color: #d6d6d6; font-family: Arial, sans-serif; line-height: 1.7; }
+        .legal-top { background: #000; border-bottom: 1px solid rgba(255,255,255,.08); padding: 14px 0; }
+        .legal-top img { height: 60px; width: auto; filter: drop-shadow(0 0 6px rgba(212,175,85,.35)); }
+        .legal-top a.back { color: #d4af55; text-decoration: none; font-weight: 600; }
+        .legal-wrap { max-width: 860px; }
+        .legal-wrap h1 { color: #fff; font-size: clamp(1.8rem, 4vw, 2.4rem); }
+        .legal-wrap h2 { color: #d4af55; font-size: 1.3rem; margin-bottom: 14px; }
+        .legal-wrap section { background: #161616; border: 1px solid rgba(255,255,255,.08); border-radius: 12px; padding: 24px 28px; }
+        .legal-wrap strong { color: #fff; }
+        .legal-wrap a { color: #d4af55; }
+        @media (max-width: 575px) { .legal-wrap section { padding: 18px; } }
+            .arx-logo-link { display: inline-flex; align-items: center; gap: 14px; text-decoration: none; }
+        .arx-brand { display: flex; flex-direction: column; line-height: 1; font-family: 'Oswald', sans-serif; }
+        .arx-brand__name { color: #fff; font-size: 1.35rem; font-weight: 700; letter-spacing: 2px; }
+        .arx-brand__tag { color: #d4af55; font-size: .78rem; letter-spacing: 6px; text-transform: uppercase; margin-top: 5px; }
+    </style>
 </head>
 <body>
-    <div class="container my-5">
+    <header class="legal-top">
+        <div class="container legal-wrap d-flex align-items-center justify-content-between">
+            <a href="index.html" class="arx-logo-link"><img src="assets/img/logos/Logo1150-transparent.png" alt="1150 ARXION Security"><span class="arx-brand"><span class="arx-brand__name">1150 ARXION</span><span class="arx-brand__tag">Security</span></span></a>
+            <a href="index.html" class="back"><i class="fas fa-arrow-left me-2"></i>Retour au site</a>
+        </div>
+    </header>
+    <div class="container legal-wrap my-5">
         <h1 class="mb-4">Politique de Confidentialité</h1>
         
         <section class="mb-5">
@@ -80,13 +103,13 @@
             <ul>
                 <li>Par email : contact@1150arxion.fr</li>
                 <li>Par téléphone : +33 7 68 92 21 25</li>
-                <li>Par courrier : 1 Avenue de la Foret, 35340 Liffré</li>
+                <li>Par courrier : 5 Rue du Manoir de Servigne, 35000 Rennes</li>
             </ul>
         </section>
     </div>
 
     <!-- Scripts -->
-    <script src="assets/js/jquery-3.6.0.min.js"></script>
-    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/vendor/jquery-3.6.0.min.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
 </body>
 </html>
