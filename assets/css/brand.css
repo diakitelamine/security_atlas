@@ -507,3 +507,27 @@ i.fas[style*="font-size: 2rem"]::before,
 .arx-card { padding-top: 34px; }
 @media (max-width: 991px) { .arx-round { --arx-round: 140px; } }
 @media (max-width: 575px) { .arx-round { --arx-round: 130px; } }
+
+/* Cartes services avec photo ronde : contenu centré et ordonné */
+.arx-card:has(> .arx-round) { align-items: center; text-align: center; }
+.arx-card:has(> .arx-round) > .arx-card__title {
+    position: relative; padding-bottom: 14px; margin-bottom: 18px;
+}
+.arx-card:has(> .arx-round) > .arx-card__title::after {
+    content: ""; position: absolute; left: 50%; bottom: 0; transform: translateX(-50%);
+    width: 42px; height: 2px; border-radius: 2px; background: var(--arx-gold);
+}
+.arx-card:has(> .arx-round) ul { width: 100%; margin-bottom: 26px; }
+.arx-card:has(> .arx-round) li {
+    padding: 8px 0; margin: 0; border-bottom: 1px solid rgba(255, 255, 255, .06);
+}
+.arx-card:has(> .arx-round) li:last-child { border-bottom: 0; }
+.arx-card:has(> .arx-round) li::before {
+    position: static; display: inline-block; vertical-align: middle;
+    margin: -2px 10px 0 0;
+}
+.arx-card:has(> .arx-round) .arx-card__more {
+    padding: 9px 22px; border: 1px solid rgba(212, 175, 85, .55); border-radius: 999px;
+    transition: background .3s ease, color .3s ease;
+}
+.arx-card:has(> .arx-round):hover .arx-card__more { background: var(--arx-gold); color: #000; }
